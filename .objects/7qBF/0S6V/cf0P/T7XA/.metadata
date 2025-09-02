@@ -1,0 +1,13 @@
+﻿{
+  "Name": "POLYGON",
+  "Type": "Element",
+  "Id": "T7XA_Uo6j0SrkxtQqh5wPg",
+  "Reference": "RFT5XYOQkESUhwykwu9XEQ/T7XA_Uo6j0SrkxtQqh5wPg",
+  "ParentRef": "RFT5XYOQkESUhwykwu9XEQ/cf0PFx59YkGrd0_zhvXG3g",
+  "Created": "2025-09-01T08:03:41.9298859Z",
+  "Updated": "2025-09-01T08:03:41.9298859Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

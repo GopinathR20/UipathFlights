@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tXfI_buAWk2o-r83IKAF-Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/travel/flights" CVScreenId="b3932d5e-7616-42e5-9a96-7fd77a5db1be" CvTextArea="424, 739, 75, 18" CvTextArgument="Chennai" CvType="Text" DesignTimeRectangle="359, 715, 353, 70" DesignTimeScaleFactor="1.25" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='II2One j0Ppje zmMKJ LbIaRd' aaname='' /&gt;" Guid="f3cf5818-d1f9-4611-b9e5-bdd978a724e1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Cheap Flights from Chennai - Google Flights' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b3932d5e-7616-42e5-9a96-7fd77a5db1be" CvElementArea="382, 738, 24, 23" CvType="Icon" DesignTimeRectangle="380, 736, 28, 27" ElementType="Icon" Guid="1d8ea011-c078-4b6b-a4b8-12e63bf8d679" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAYAAABvCO8sAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAHgSURBVEhL7ZRpSwJRFIb7VblPZi6llWXamFZGQUFRUgkGSRuWRgsSrWLl0jJE9RdPHMHBc4/XxrZPfXhAnPc9zzAz93R1m6zwl3SJf/w2/8If50tCi1WBwFCwjsXqYNfbYVhoMtsgMTsPueMCVLU3qGnvdaraK+SOCjCdmINuk431RAwJvT4/FM5vdImM07Mr6HP7WL8j4UBgGG6rGhsuo1h+BI9vgM0xJLQ7nHBZLJOB29k8jEWiegZ/7+4fkkzhoih9t22FqXSGDFpYXGGZBsvJFMkuLq+yDNJGaINS5VkfsLWXa5Gh7B+e6vmz6xK7jkiFQ8EQuWP/YJBlRMJqjHScLg/LSIVqbJqU8ViIGRGlx0U6ze+6gVQ4Hp0kZbujh2VEHIqTdCJqnGWkQtwizeXgaIRlREJhlXTwSIkZqdBktkOp8qSX8dMXMyIHTR/N9V215eaRCpH19Ca544WlJMs0WE1tkGxyLc0ySFuhs9cN9w90y+DBHwmN6xl1Ygqy+ROSweOkKC4271MhEo0nyLDPwMWO71KcY1iIxKdmoPz4woaL4M6NqDHW71iIuL39kNnOQvmJi+9qGmxkdqDX5WU9EcPCBja7AqNjav2xIXhczJbWi7oVHQu/y7/wx/kALNKT7WcrCVgAAAAASUVORK5CYII=" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bd38dd098ceb03e54519d0ef3f80c74b.png" xmlns="">0AkTkn-fphkq0gDbriWioQA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

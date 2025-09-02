@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oP78f-ScXE-obgyTjKpzOQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/travel/flights" CVScreenId="16953cf4-f08e-4cfe-aa1f-75a3b5102f83" CvElementArea="889, 815, 140, 55" CvTextArea="946, 834, 58, 16" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="948, 830, 58, 25" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Search' tag='SPAN' type='' class='VfPpkd-vQzf8d' check:innerText='Search' /&gt;" Guid="76439810-d101-42bc-948b-f0bbcf887afa" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Cheap Flights from New York to Los Angeles (NYC - LAX) - Google Flights' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="16953cf4-f08e-4cfe-aa1f-75a3b5102f83" CvElementArea="889, 815, 140, 55" CvTextArea="946, 834, 58, 16" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="893, 818, 133, 50" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Search for flights' tag='BUTTON' type='' class='VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-k8QpJ VfPpkd-LgbsSe-OWXEXe-Bz112c-M1Soyc nCP5yc AjY5Oe LQeN7 TUT4y zlyfOd' aaname='Search' check:innerText='Search' /&gt;" Guid="221914dc-fcf2-4042-9878-51241fc32d9a" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fec4837b6d6b9b27d97b248c5696bb98.png" xmlns="">0IfzmvSAdmkuyw-5JRWAsLQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

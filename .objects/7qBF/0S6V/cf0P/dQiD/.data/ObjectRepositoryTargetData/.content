@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FZljtIoi2kCFI9ZTXvyjag" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/travel/flights" CVScreenId="256490cc-ce5a-4347-97f2-546a3cf16d75" CvElementArea="1453, 966, 111, 45" CvTextArea="1486, 979, 45, 16" CvTextArgument="Done" CvType="Button" DesignTimeRectangle="1452, 965, 111, 45" DesignTimeScaleFactor="1.25" FuzzyMatches="10000" FuzzySelectorArgument="&lt;webctrl class='VfPpkd-RLmnJb' type='' parentid='ow22' tag='DIV' aaname='' /&gt;" Guid="055b57bc-a69e-46df-8bd5-fdd9ad034b95" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Cheap Flights Worldwide &amp;amp; Book Your Ticket - Google Flights' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3d7d48fc15d968408f6550531cdfd7a5.png" xmlns="">0W0wLbOQ1QkyXspBQXF30Gw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Input 'Thu, Sep 11'",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "QjStZ_m7sEWHvUGLVqzPSQ",
+  "Reference": "RFT5XYOQkESUhwykwu9XEQ/QjStZ_m7sEWHvUGLVqzPSQ",
+  "ParentRef": "RFT5XYOQkESUhwykwu9XEQ/cf0PFx59YkGrd0_zhvXG3g",
+  "Created": "2025-09-01T08:54:50.4571417Z",
+  "Updated": "2025-09-01T08:54:50.4571417Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

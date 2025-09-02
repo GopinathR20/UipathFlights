@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eBL7MxUNJ0GDVzFDeNQfpw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/travel/flights" CVScreenId="20a02218-4045-4372-8f65-ae49a9e528d2" CvTextArea="796, 740, 93, 17" CvTextArgument="Where to?" CvType="Text" DesignTimeRectangle="722, 715, 353, 70" DesignTimeScaleFactor="1.25" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl aria-label='Where to? ' tag='INPUT' type='text' class='II2One j0Ppje zmMKJ LbIaRd' placeholder='Where to?' aaname='' /&gt;" Guid="6311351f-9c81-4f6a-aec1-1c4555971b02" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Cheap Flights from Chennai - Google Flights' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ce5205088bcaea1edfcce44abc475b54.png" xmlns="">0dsXtoRIDJ0arg_kA3KHYGQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

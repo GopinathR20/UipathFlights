@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FNupS8chP0O-O2iZDqr_WQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/travel/flights" CVScreenId="075a502d-7367-4b63-b041-28acd1050805" CvElementArea="1095, 778, 464, 71" CvType="InputBox" DesignTimeRectangle="1155, 781, 385, 68" DesignTimeScaleFactor="1.25" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl aria-label='Departure' tag='INPUT' type='text' class='TP4Lpb eoY5cb j0Ppje' placeholder='Departure' aaname='' /&gt;" Guid="d0020889-ee27-442d-9681-59f5bbf94579" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Cheap Flights Worldwide &amp;amp; Book Your Ticket - Google Flights' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1115, 799, 30, 30" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl parentid='ow22' tag='svg' type='' class=' NMm5M' aaname='' /&gt;" Guid="542f71bf-7cb2-4ee2-b6f7-263345492081" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1e8a5088db242e374ec872d2969c0e3c.png" xmlns="">0ucwWlceXRkeZ-xgoCGPJTQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

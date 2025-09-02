@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Chennai",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "6Kg_ceLXg0Csb4c5DiLbzA",
+  "Reference": "RFT5XYOQkESUhwykwu9XEQ/6Kg_ceLXg0Csb4c5DiLbzA",
+  "ParentRef": "RFT5XYOQkESUhwykwu9XEQ/cf0PFx59YkGrd0_zhvXG3g",
+  "Created": "2025-09-01T08:11:17.4352196Z",
+  "Updated": "2025-09-01T08:11:17.4352196Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

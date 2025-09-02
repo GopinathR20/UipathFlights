@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hKAhDcuNPkqurWtaH9kq-A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/travel/flights" CVScreenId="d095c9db-0094-4fbd-bf89-6d7167e58d35" CvElementArea="1095, 547, 465, 71" CvType="InputBox" DesignTimeRectangle="1155, 550, 385, 68" DesignTimeScaleFactor="1.25" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl aria-label='Departure' tag='INPUT' type='text' class='TP4Lpb eoY5cb j0Ppje' placeholder='Departure' aaname='' /&gt;" Guid="c184dddd-ffb9-4476-998e-7fa2dd5892e5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Find Cheap Flights Worldwide &amp;amp; Book Your Ticket - Google Flights' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d095c9db-0094-4fbd-bf89-6d7167e58d35" CvTextArea="1154, 574, 91, 22" CvTextArgument="Departure" CvType="Text" DesignTimeRectangle="1095, 549, 465, 70" FuzzySelectorArgument="&lt;webctrl type='' class='MM7Ezd fa5vu' isleaf='1' parentid='ow22' tag='DIV' aaname='' /&gt;" Guid="018aaee9-560d-4190-87e0-87bb25f4e72e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d2de0ff1d8bb7d7412acb5fd9620caf4.png" xmlns="">0ZJlWe22jJkKovGiAbbQA4w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
